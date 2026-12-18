@@ -1,0 +1,17 @@
+{
+  "name": "pmg-competitive-feature-matrix",
+  "displayName": "Objective Competitive Teardowns and Capability Gap Matrices (Phân tích đối thủ khách quan và lập ma trận khoảng cách năng lực)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pmg-competitive-feature-matrix",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Objective Competitive Teardowns and Capability Gap Matrices | Phân tích đối thủ khách quan và lập ma trận khoảng cách năng lực - Thực hiện đánh giá sản phẩm đối thủ dựa trên bằng chứng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pmg-competitive-feature-matrix (Phân tích đối thủ khách quan và lập ma trận khoảng cách năng lực) to my current task",
+    "Validate inputs and checklist for pmg-competitive-feature-matrix"
+  ]
+}
